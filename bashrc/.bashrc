@@ -130,6 +130,9 @@ umask 022
 #-- Neovim path ------------------------------------------------------------
 export PATH="$PATH:/opt/nvim/bin"
 
+#-- .local/bin -------------------------------------------------------------
+export PAT="$PATH:$HOME/.local/bin"
+
 #-- Xilinx & Petalinux -----------------------------------------------------
 # Aliases
 alias xilinx='source xilinx.sh'
