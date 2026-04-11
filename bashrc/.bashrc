@@ -133,6 +133,9 @@ export PATH="$PATH:/opt/nvim/bin"
 #-- .local/bin -------------------------------------------------------------
 export PAT="$PATH:$HOME/.local/bin"
 
+#-- platformIO -------------------------------------------------------------
+export PAT="$PATH:$HOME/.platformio/penv/bin"
+
 #-- Xilinx & Petalinux -----------------------------------------------------
 # Aliases
 alias xilinx='source xilinx.sh'
