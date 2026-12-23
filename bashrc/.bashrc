@@ -139,7 +139,7 @@ export PATH="$PATH:$HOME/.platformio/penv/bin"
 #-- Xilinx & Petalinux -----------------------------------------------------
 # Aliases
 alias xilinx='source xilinx.sh'
-alias minized='minicom -D /dev/ttyACM0 -b 115200'
+alias minizybo='minicom -D /dev/ttyUSB1 -b 115200'
 alias vivado='vivado -nojournal -nolog -notrace &'
 
 # Paths
